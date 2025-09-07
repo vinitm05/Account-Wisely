@@ -1,0 +1,1 @@
+footer, contact us, header - responsive, all changes done
